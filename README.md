@@ -1,50 +1,58 @@
-# Welcome to your Expo app 👋
+<h1>Bem-vindo(a) ao Turtly</h1>
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+<p><strong>Turtly</strong> é um aplicativo que utiliza o método <strong>Pomodoro</strong> para ajudar você a manter o foco e a produtividade.<br>
+Com um <strong>tema aquático</strong> que transmite <strong>relaxamento e tranquilidade</strong>, o app oferece uma experiência leve e divertida, repleta de <strong>animais marinhos</strong>.</p>
 
-## Get started
+<p>Você pode escolher entre <strong>modo de foco</strong>, <strong>pausa curta</strong> e <strong>pausa longa</strong>, equilibrando concentração e descanso para atingir seus objetivos, seja estudando, trabalhando ou realizando qualquer outra atividade que exija atenção.</p>
 
-1. Install dependencies
+<h2>🚀Como começar</h2>
 
-   ```bash
-   npm install
-   ```
+<h3>1) Faça um fork do projeto</h3>
+<ol>
+  <li>
+     Acesse o repositório do Turtly no GitHub: 
+     <a href="https://github.com/viinii3/Turtly" target="_blank">
+        Repositório do App Turtly
+     </a>
+  </li>
+  <li>Clique no botão <strong>"Fork"</strong>.</li>
+</ol>
 
-2. Start the app
+<h3>2️) Clone o repositório forkado</h3>
+<p>Após criar o fork, clone o projeto para a sua máquina local:</p>
 
-   ```bash
-   npx expo start
-   ```
+<pre><code>git clone https://github.com/&lt;seu-usuario&gt;/turtly.git
+</code></pre>
 
-In the output, you'll find options to open the app in a
+<p>Em seguida, entre na pasta do projeto:</p>
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+<pre><code>cd turtly
+</code></pre>
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+<h2>⚙️Instalar dependências</h2>
 
-## Get a fresh project
+<pre><code>npm install
+</code></pre>
 
-When you're ready, run:
+<h2>▶️Iniciar o app</h2>
 
-```bash
-npm run reset-project
-```
+<pre><code>npx expo start
+</code></pre>
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+<p>No terminal, você verá opções para abrir o app em:</p>
+<ul>
+  <li><strong>Development build</strong></li>
+  <li><strong>Emulador Android</strong></li>
+  <li><strong>Simulador iOS</strong></li>
+  <li><strong>Expo Go</strong> (modo sandbox para testes rápidos)</li>
+</ul>
 
-## Learn more
+<p>Você pode começar a desenvolver editando os arquivos dentro do diretório <strong>app/</strong>.<br>
+Este projeto utiliza <strong>file-based routing</strong>.</p>
 
-To learn more about developing your project with Expo, look at the following resources:
+<h2>🆑Criar um novo projeto limpo</h2>
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+<pre><code>npm run reset-project
+</code></pre>
 
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+<p>Esse comando move o código de exemplo para o diretório <code>app-example</code> e cria uma nova estrutura limpa no diretório <code>app/</code> para você iniciar o desenvolvimento.</p>
